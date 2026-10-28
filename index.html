@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11151c">
+  <meta name="description" content="Moonlit Lull — 月明かりの下で、心ほどけるひとときを。FINAL FANTASY XIVの対話店。">
+  <title>Moonlit Lull | A quiet moment, just for you.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Moonlit Lull ホーム">
+      <span class="brand-mark" aria-hidden="true">☾</span>
+      <span class="brand-name">Moonlit <i>Lull</i></span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="メニューを開く"><span></span><span></span></button>
+    <nav class="nav" id="main-nav" aria-label="メインナビゲーション">
+      <button class="nav-link active" data-page="about"><span>01</span> About</button>
+      <button class="nav-link" data-page="cast"><span>02</span> Cast</button>
+      <button class="nav-link" data-page="gallery"><span>03</span> Gallery</button>
+      <button class="nav-link" data-page="price"><span>04</span> Price</button>
+      <button class="nav-link" data-page="reservation"><span>05</span> Reservation</button>
+    </nav>
+    <a class="header-reserve" href="#reservation" data-go="reservation">ご予約 <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> A PRIVATE LOUNGE <span></span></p>
+        <h1>Moonlit <em>Lull</em></h1>
+        <p class="hero-jp">月明かりの下で、<br>静穏のひとときを。</p>
+        <p class="hero-copy">日常から少し離れて、ゆっくりと言葉を交わす場所。</p>
+        
+      </div>
+     </section>
+
+    <div class="section-nav" aria-label="ページ切り替え">
+      <button class="section-tab active" data-page="about"><span>01</span><b>About</b><small>お店の説明</small></button>
+      <button class="section-tab" data-page="cast"><span>02</span><b>Cast</b><small>キャスト</small></button>
+      <button class="section-tab" data-page="gallery"><span>03</span><b>Gallery</b><small>内装</small></button>
+      <button class="section-tab" data-page="price"><span>04</span><b>Price</b><small>価格</small></button>
+      <button class="section-tab" data-page="reservation"><span>05</span><b>Reservation</b><small>ご予約</small></button>
+    </div>
+
+    <div class="pages">
+      <section class="page active" id="page-about" data-section="about">
+        <div class="section-heading">
+          <p class="eyebrow">01 — ABOUT US</p>
+          <h2>Stay a little.<br><em>Leave a little lighter.</em></h2>
+          <p class="heading-jp">ほんの少し、肩の力を抜いて。</p>
+        </div>
+        <div class="about-layout">
+          <div class="photo-frame about-photo">
+            <img src="assets/ss/lounge-main.jpg" alt="店内のスクリーンショット（差し替え用）" onerror="this.parentElement.classList.add('placeholder'); this.style.display='none'">
+            <div class="photo-placeholder"><span>YOUR SCREENSHOT</span><small>assets/ss/lounge-main.jpg</small></div>
+            <span class="frame-index">FIG. 01</span>
+          </div>
+          <div class="about-text">
+            <p class="eyebrow">THE CONCEPT</p>
+            <h3>会話を楽しむ、<br>大人のための小さなラウンジ。</h3>
+            <p>Moonlit Lull は、FINAL FANTASY XIV の世界で言葉を交わし、心地よい時間を過ごすための対話店です。</p>
+            <p>気軽なおしゃべりも、少し深い話も。決まった物語を演じるより、その日、その場で生まれる会話を大切にしています。</p>
+            <p>慌ただしい日々の合間に、月明かりのように静かでやさしいひとときを。</p>
+            <div class="detail-list">
+              <div><span>STYLE</span><b>Conversation Lounge</b></div>
+              <div><span>WORLD</span><b>MANA DC / PANDAEMONIUM</b></div>
+              <div><span>OPEN</span><b>不定期</b></div>
+            </div>
+            <button class="outline-button" data-go="reservation">ご利用・ご予約について <span>↗</span></button>
+          </div>
+        </div>
+        <div class="quote-band"><span class="quote-moon">☾</span><p>“ Let the night be gentle. ”</p><small>今夜が、少しだけ好きになるように。</small></div>
+      </section>
+
+      <section class="page" id="page-cast" data-section="cast" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">02 — OUR CAST</p>
+          <h2>Meet the <em>Cast.</em></h2>
+          <p class="heading-jp">今夜の会話を、ともに。</p>
+          <p class="section-intro">それぞれの個性を持つキャストが、お客様をお迎えします。</p>
+        </div>
+        <div class="cast-grid">
+          <article class="cast-card">
+            <div class="cast-photo"><img src="assets/ss/cast-01.jpg" alt="キャスト1のSS" onerror="this.parentElement.classList.add('placeholder'); this.style.display='none'"><div class="photo-placeholder"><span>CAST SS</span><small>assets/ss/cast-01.jpg</small></div><span class="cast-number">01</span></div>
+            <div class="cast-info"><p class="eyebrow">CAST </p><h3>Kyo Takamine</h3><p class="cast-role">落ち着いた会話と、ゆったりした時間。</p><p>プロフィールや好きな話題などをここに記載します。実際のキャラクターSSに差し替えてご利用ください。</p><div class="tags"><span>雑談</span><span>ゲーム</span><span>ゆったり</span></div></div>
+          </article>
+          <article class="cast-card">
+            <div class="cast-photo"><img src="assets/ss/cast-02.jpg" alt="キャスト2のSS" onerror="this.parentElement.classList.add('placeholder'); this.style.display='none'"><div class="photo-placeholder"><span>CAST SS</span><small>assets/ss/cast-02.jpg</small></div><span class="cast-number">02</span></div>
+            <div class="cast-info"><p class="eyebrow">CAST </p><h3>Yura Dazkar</h3><p class="cast-role">何気ない話から、少し深い話まで。</p><p>キャストごとの雰囲気や得意な話題、出勤予定などを紹介できます。</p><div class="tags"><span>日常</span><span>創作</span><span>聞き上手</span></div></div>
+          </article>
+         
+        </div>
+     
+      </section>
+      
+      <section class="page" id="page-gallery" data-section="gallery" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">03 — THE INTERIOR</p>
+          <h2>A place to <em>unwind.</em></h2>
+          <p class="heading-jp">静かな夜を彩る、私たちの空間。</p>
+          <p class="section-intro">内装のスクリーンショットを通して、Moonlit Lull の雰囲気をご紹介します。</p>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-large" data-image="assets/ss/interior-01.jpg" aria-label="内装写真1を拡大"><img src="assets/ss/interior-01.jpg" alt="内装SS 1" onerror="this.parentElement.classList.add('placeholder'); this.style.display='none'"><div class="photo-placeholder"><span>INTERIOR 01</span><small>assets/ss/interior-01.jpg</small></div><span class="gallery-caption">01 <i>Main Lounge</i></span></button>
+          <button class="gallery-item" data-image="assets/ss/interior-02.jpg" aria-label="内装写真2を拡大"><img src="assets/ss/interior-02.jpg" alt="内装SS 2" onerror="this.parentElement.classList.add('placeholder'); this.style.display='none'"><div class="photo-placeholder"><span>INTERIOR 02</span><small>assets/ss/interior-02.jpg</small></div><span class="gallery-caption">02 <i>Private Moment</i></span></button>
+          <button class="gallery-item" data-image="assets/ss/interior-03.jpg" aria-label="内装写真3を拡大"><img src="assets/ss/interior-03.jpg" alt="内装SS 3" onerror="this.parentElement.classList.add('placeholder'); this.style.display='none'"><div class="photo-placeholder"><span>INTERIOR 03</span><small>assets/ss/interior-03.jpg</small></div><span class="gallery-caption">03 <i>Details</i></span></button>
+        </div>
+        <p class="gallery-hint">写真を選択すると拡大表示されます。</p>
+      </section>
+      
+      <section class="page" id="page-price" data-section="price" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">04 — PRICE MENU</p>
+          <h2>A little luxury, <em>just for you.</em></h2>
+          <p class="heading-jp">月明かりの夜に、静穏のひとときを。</p>
+          <p class="section-intro">Moonlit Lull の料金をご案内します。</p>
+        </div>
+
+        <div class="price-menu">
+          <section class="price-category" aria-labelledby="price-service-title">
+            <h3 id="price-service-title"><span>01</span> Service Menu</h3>
+            <div class="price-row">
+              <div class="price-info">
+                <h4>指名料</h4>
+                <p>お好みのキャストをご指名いただけます。</p>
+              </div>
+              <div class="price-value">30万 <small>Gil</small></div>
+            </div>
+          </section>
+
+          <section class="price-category" aria-labelledby="price-box-title">
+            <h3 id="price-box-title"><span>02</span> Private Box</h3>
+            <article class="price-card">
+              <div class="price-card-top">
+                <h4>Moon Box</h4>
+                <span class="price-value">100万 <small>Gil</small></span>
+              </div>
+              <p>落ち着いた空間で、特別な時間を。</p>
+            </article>
+            <article class="price-card featured">
+              <div class="price-card-top">
+                <h4>Lull Suite</h4>
+                <span class="price-value">150万 <small>Gil</small></span>
+              </div>
+              <p>より贅沢なひとときを過ごす特別プラン。</p>
+            </article>
+          </section>
+
+          <p class="price-note">※ 料金・サービス内容は実際のメニューに合わせて変更してください。</p>
+        </div>
+      </section>
+
+     <section class="page" id="page-reservation" data-section="reservation" hidden>
+        <div class="section-heading">
+          <p class="eyebrow">04 — RESERVATION</p>
+          <h2>Your evening <em>begins here.</em></h2>
+          <p class="heading-jp">ご予約・ご来店について</p>
+          <p class="section-intro">ご来店を希望される方は、下記の方法からご連絡ください。</p>
+        </div>
+        <div class="reservation-layout">
+          <div class="reservation-copy">
+            <p class="eyebrow">HOW TO RESERVE</p>
+            <h3>今夜のひとときを、<br>ご一緒に。</h3>
+            <p>予約窓口から、ご希望の日時・人数・ご希望のキャスト（任意）をお知らせください。確認後、スタッフよりご案内します。</p>
+            <div class="reservation-steps">
+              <div><span>01</span><p><b>連絡する</b><small>予約用Discord・Xなどからご連絡ください。</small></p></div>
+              <div><span>02</span><p><b>日時を相談</b><small>ご希望の日時と内容を確認します。</small></p></div>
+              <div><span>03</span><p><b>ご来店</b><small>当日は案内に沿ってお越しください。</small></p></div>
+            </div>
+          </div>
+          <aside class="reservation-card">
+            <span class="card-moon">☾</span>
+            <p class="eyebrow">RESERVATION DESK</p>
+            <h3>Reserve a moment.</h3>
+            <p>ご予約・お問い合わせはこちら</p>
+            <a class="reserve-link" href="#" id="discord-link" target="_blank" rel="noopener">Discordで予約する <span>↗</span></a>
+            <a class="reserve-link secondary" href="#" id="x-link" target="_blank" rel="noopener">Xでお問い合わせ <span>↗</span></a>
+            <div class="reservation-meta"><span>OPEN</span><b>不定期</b></div>
+            <div class="reservation-meta"><span>LOCATION</span><b>Mana Pandaeonium</b></div>
+          </aside>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">☾</span><span class="brand-name">Moonlit <i>Lull</i></span></a>
+    <p>A quiet moment, just for you.</p>
+    <small>FINAL FANTASY XIV © SQUARE ENIX</small>
+    <small class="disclaimer">本サイトはファンによる非公式ファンサイトです。株式会社スクウェア・エニックスとは関係ありません。</small>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="画像拡大" hidden>
+    <button class="lightbox-close" aria-label="閉じる">×</button>
+    <img src="" alt="拡大表示">
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
