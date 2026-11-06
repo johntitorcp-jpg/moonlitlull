@@ -220,7 +220,7 @@ img { max-width: 100%; display: block; }
 .price-info h4, .price-card h4 { margin: 0; color: var(--text); font-size: 16px; font-weight: 400; letter-spacing: .04em; }
 .price-info p, .price-card > p { margin: 8px 0 0; color: var(--muted); font-size: 12px; line-height: 1.9; }
 .price-value { flex-shrink: 0; color: var(--gold); font: 400 23px var(--serif); white-space: nowrap; }
-.price-value small { color: var(--gold-dim); font: 400 10px var(--sans); letter-spacing: .08em; }
+.price-value small { color: var(--gold-dim); font: 400 14px var(--sans); letter-spacing: .08em; }
 .price-card { margin-top: 14px; padding: 25px 27px; border: 1px solid rgba(200,185,144,.16); background: linear-gradient(120deg, rgba(200,185,144,.035), transparent 70%), var(--bg-soft); transition: border-color .25s, background .25s; }
 //.price-card:hover { border-color: var(--gold-dim); }
 .price-card.featured { border-color: var(--line); background: linear-gradient(120deg, rgba(200,185,144,.08), transparent 70%), var(--panel); }
