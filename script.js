@@ -1,7 +1,7 @@
 // Moonlit Lull — ページ切り替え・画像拡大・予約リンク設定
 // 下のURLを実際の予約窓口に変更してください。未設定のままなら案内ダイアログが表示されます。
 const RESERVATION_LINKS = {
-  discord: "", // 例: "https://discord.gg/your-invite"
+  form: "https://docs.google.com/forms/d/e/1FAIpQLSdLn1ZhCNGHMki-QGY7PCkookckIW6_S3T2bjXZG3mq6MrjlQ/viewform", 
   x: "https://x.com/MLL_FF14/all"        // 例: "https://x.com/your_account"
 };
 
@@ -55,7 +55,7 @@ function configureLink(id, url, label) {
     link.href = url;
   }
 }
-configureLink("discord-link", RESERVATION_LINKS.discord, "Discord予約");
+configureLink("form-link", RESERVATION_LINKS.form, "予約フォーム");
 configureLink("x-link", RESERVATION_LINKS.x, "Xお問い合わせ");
 
 // Gallery lightbox
